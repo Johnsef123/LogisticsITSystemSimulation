@@ -1,0 +1,30 @@
+C:\Users\admin\Desktop\Assignment-Software Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\obj\Debug\net8.0\LogisticsITSystemSimulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Desktop\Assignment-Software Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\obj\Debug\net8.0\LogisticsITSystemSimulator.AssemblyInfoInputs.cache
+C:\Users\admin\Desktop\Assignment-Software Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\obj\Debug\net8.0\LogisticsITSystemSimulator.AssemblyInfo.cs
+C:\Users\admin\Desktop\Assignment-Software Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\obj\Debug\net8.0\LogisticsITSystemSimulator.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\Assignment-Software Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\obj\Debug\net8.0\LogisticsITSystemSimulator.sourcelink.json
+C:\Users\admin\Desktop\Assignment-Software Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\bin\Debug\net8.0\LogisticsITSystemSimulator.exe
+C:\Users\admin\Desktop\Assignment-Software Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\bin\Debug\net8.0\LogisticsITSystemSimulator.deps.json
+C:\Users\admin\Desktop\Assignment-Software Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\bin\Debug\net8.0\LogisticsITSystemSimulator.runtimeconfig.json
+C:\Users\admin\Desktop\Assignment-Software Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\bin\Debug\net8.0\LogisticsITSystemSimulator.dll
+C:\Users\admin\Desktop\Assignment-Software Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\bin\Debug\net8.0\LogisticsITSystemSimulator.pdb
+C:\Users\admin\Desktop\Assignment-Software Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\obj\Debug\net8.0\LogisticsITSystemSimulator.dll
+C:\Users\admin\Desktop\Assignment-Software Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\obj\Debug\net8.0\refint\LogisticsITSystemSimulator.dll
+C:\Users\admin\Desktop\Assignment-Software Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\obj\Debug\net8.0\LogisticsITSystemSimulator.pdb
+C:\Users\admin\Desktop\Assignment-Software Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\obj\Debug\net8.0\LogisticsITSystemSimulator.genruntimeconfig.cache
+C:\Users\admin\Desktop\Assignment-Software Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\obj\Debug\net8.0\ref\LogisticsITSystemSimulator.dll
+C:\Users\admin\Desktop\Assignment_Software_Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\bin\Debug\net8.0\LogisticsITSystemSimulator.exe
+C:\Users\admin\Desktop\Assignment_Software_Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\bin\Debug\net8.0\LogisticsITSystemSimulator.deps.json
+C:\Users\admin\Desktop\Assignment_Software_Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\bin\Debug\net8.0\LogisticsITSystemSimulator.runtimeconfig.json
+C:\Users\admin\Desktop\Assignment_Software_Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\bin\Debug\net8.0\LogisticsITSystemSimulator.dll
+C:\Users\admin\Desktop\Assignment_Software_Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\bin\Debug\net8.0\LogisticsITSystemSimulator.pdb
+C:\Users\admin\Desktop\Assignment_Software_Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\obj\Debug\net8.0\LogisticsITSystemSimulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Desktop\Assignment_Software_Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\obj\Debug\net8.0\LogisticsITSystemSimulator.AssemblyInfoInputs.cache
+C:\Users\admin\Desktop\Assignment_Software_Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\obj\Debug\net8.0\LogisticsITSystemSimulator.AssemblyInfo.cs
+C:\Users\admin\Desktop\Assignment_Software_Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\obj\Debug\net8.0\LogisticsITSystemSimulator.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\Assignment_Software_Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\obj\Debug\net8.0\LogisticsITSystemSimulator.sourcelink.json
+C:\Users\admin\Desktop\Assignment_Software_Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\obj\Debug\net8.0\LogisticsITSystemSimulator.dll
+C:\Users\admin\Desktop\Assignment_Software_Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\obj\Debug\net8.0\refint\LogisticsITSystemSimulator.dll
+C:\Users\admin\Desktop\Assignment_Software_Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\obj\Debug\net8.0\LogisticsITSystemSimulator.pdb
+C:\Users\admin\Desktop\Assignment_Software_Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\obj\Debug\net8.0\LogisticsITSystemSimulator.genruntimeconfig.cache
+C:\Users\admin\Desktop\Assignment_Software_Development\LogisticsITSystemSimulator\LogisticsITSystemSimulator\obj\Debug\net8.0\ref\LogisticsITSystemSimulator.dll
